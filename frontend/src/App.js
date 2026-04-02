@@ -3,6 +3,8 @@ import { useEffect, useState } from "react";
 function App() {
   const [users, setUsers] = useState([]);
 
+  const = ;
+
   useEffect(() => {
     fetch("http://54.175.116.50:5000/api/users")
       .then(res => res.json())
